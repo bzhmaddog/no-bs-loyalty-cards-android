@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">我的卡片</string>
+    <string name="list_empty">还没有卡片。\n扫描第一张吧。</string>
+    <string name="scan_title">扫描卡片</string>
+    <string name="scan_hint">对准条形码或二维码</string>
+    <string name="camera_needed">扫描卡片需要使用相机。</string>
+    <string name="camera_allow">允许使用相机</string>
+    <string name="camera_settings">打开设置</string>
+    <string name="new_card">新卡片</string>
+    <string name="shop_name">商店名称</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="back">返回</string>
+    <string name="more">更多选项</string>
+    <string name="rename">重命名</string>
+    <string name="change_picture">更换图片</string>
+    <string name="remove_picture">移除图片</string>
+    <string name="picture_error">无法打开此图片。</string>
+    <string name="delete">删除</string>
+    <string name="delete_title">删除“%1$s”？</string>
+    <string name="delete_message">重新添加时需要原卡。</string>
+    <string name="code_description">待扫描的码</string>
+    <string name="widget_description">最常用的卡片，锁屏上也能查看</string>
+    <string name="widget_empty">还没有卡片。点按即可添加。</string>
+    <string name="save_backup">保存备份</string>
+    <string name="restore_backup">恢复备份</string>
+    <string name="backup_saved">备份已保存</string>
+    <string name="backup_error">无法保存备份。</string>
+    <string name="cards_added">已添加卡片：%1$d</string>
+    <string name="restore_error">此文件不是卡片备份。</string>
+</resources>

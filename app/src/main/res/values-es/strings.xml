@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Mis tarjetas</string>
+    <string name="list_empty">Aún no hay tarjetas.\nEscanea la primera.</string>
+    <string name="scan_title">Escanear una tarjeta</string>
+    <string name="scan_hint">Apunta al código de barras o QR</string>
+    <string name="camera_needed">Se necesita la cámara para escanear tu tarjeta.</string>
+    <string name="camera_allow">Permitir la cámara</string>
+    <string name="camera_settings">Abrir ajustes</string>
+    <string name="new_card">Nueva tarjeta</string>
+    <string name="shop_name">Nombre de la tienda</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="back">Atrás</string>
+    <string name="more">Más opciones</string>
+    <string name="rename">Cambiar nombre</string>
+    <string name="change_picture">Cambiar imagen</string>
+    <string name="remove_picture">Quitar imagen</string>
+    <string name="picture_error">No se puede abrir esta imagen.</string>
+    <string name="delete">Eliminar</string>
+    <string name="delete_title">¿Eliminar %1$s?</string>
+    <string name="delete_message">Necesitarás la tarjeta original para volver a añadirla.</string>
+    <string name="code_description">Código para escanear</string>
+    <string name="widget_description">Tus tarjetas más usadas, también en la pantalla de bloqueo</string>
+    <string name="widget_empty">Aún no hay tarjetas. Toca para añadir una.</string>
+    <string name="save_backup">Guardar copia de seguridad</string>
+    <string name="restore_backup">Restaurar copia de seguridad</string>
+    <string name="backup_saved">Copia de seguridad guardada</string>
+    <string name="backup_error">No se pudo guardar la copia de seguridad.</string>
+    <string name="cards_added">Tarjetas añadidas: %1$d</string>
+    <string name="restore_error">Este archivo no es una copia de seguridad de tarjetas.</string>
+</resources>

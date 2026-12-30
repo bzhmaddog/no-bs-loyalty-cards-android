@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Mijn kaarten</string>
+    <string name="list_empty">Nog geen kaarten.\nScan je eerste.</string>
+    <string name="scan_title">Kaart scannen</string>
+    <string name="scan_hint">Richt op de streepjescode of QR-code</string>
+    <string name="camera_needed">De camera is nodig om je kaart te scannen.</string>
+    <string name="camera_allow">Camera toestaan</string>
+    <string name="camera_settings">Instellingen openen</string>
+    <string name="new_card">Nieuwe kaart</string>
+    <string name="shop_name">Naam van de winkel</string>
+    <string name="save">Opslaan</string>
+    <string name="cancel">Annuleren</string>
+    <string name="back">Terug</string>
+    <string name="more">Meer opties</string>
+    <string name="rename">Naam wijzigen</string>
+    <string name="change_picture">Afbeelding wijzigen</string>
+    <string name="remove_picture">Afbeelding verwijderen</string>
+    <string name="picture_error">Deze afbeelding kan niet worden geopend.</string>
+    <string name="delete">Verwijderen</string>
+    <string name="delete_title">%1$s verwijderen?</string>
+    <string name="delete_message">Je hebt de originele kaart nodig om deze weer toe te voegen.</string>
+    <string name="code_description">Code om te scannen</string>
+    <string name="widget_description">Je meest gebruikte kaarten, ook op het vergrendelscherm</string>
+    <string name="widget_empty">Nog geen kaarten. Tik om er een toe te voegen.</string>
+    <string name="save_backup">Back-up opslaan</string>
+    <string name="restore_backup">Back-up terugzetten</string>
+    <string name="backup_saved">Back-up opgeslagen</string>
+    <string name="backup_error">De back-up kan niet worden opgeslagen.</string>
+    <string name="cards_added">Toegevoegde kaarten: %1$d</string>
+    <string name="restore_error">Dit bestand is geen back-up van kaarten.</string>
+</resources>

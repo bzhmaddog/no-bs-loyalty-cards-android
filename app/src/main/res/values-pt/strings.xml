@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Meus cartões</string>
+    <string name="list_empty">Nenhum cartão ainda.\nEscaneie o primeiro.</string>
+    <string name="scan_title">Escanear um cartão</string>
+    <string name="scan_hint">Aponte para o código de barras ou QR code</string>
+    <string name="camera_needed">A câmera é necessária para escanear seu cartão.</string>
+    <string name="camera_allow">Permitir câmera</string>
+    <string name="camera_settings">Abrir configurações</string>
+    <string name="new_card">Novo cartão</string>
+    <string name="shop_name">Nome da loja</string>
+    <string name="save">Salvar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="back">Voltar</string>
+    <string name="more">Mais opções</string>
+    <string name="rename">Renomear</string>
+    <string name="change_picture">Trocar imagem</string>
+    <string name="remove_picture">Remover imagem</string>
+    <string name="picture_error">Não foi possível abrir esta imagem.</string>
+    <string name="delete">Excluir</string>
+    <string name="delete_title">Excluir %1$s?</string>
+    <string name="delete_message">Você precisará do cartão original para adicioná-lo de novo.</string>
+    <string name="code_description">Código para escanear</string>
+    <string name="widget_description">Seus cartões mais usados, também na tela de bloqueio</string>
+    <string name="widget_empty">Nenhum cartão ainda. Toque para adicionar.</string>
+    <string name="save_backup">Salvar backup</string>
+    <string name="restore_backup">Restaurar backup</string>
+    <string name="backup_saved">Backup salvo</string>
+    <string name="backup_error">Não foi possível salvar o backup.</string>
+    <string name="cards_added">Cartões adicionados: %1$d</string>
+    <string name="restore_error">Este arquivo não é um backup de cartões.</string>
+</resources>

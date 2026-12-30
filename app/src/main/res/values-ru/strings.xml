@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Мои карты</string>
+    <string name="list_empty">Карт пока нет.\nОтсканируйте первую.</string>
+    <string name="scan_title">Сканировать карту</string>
+    <string name="scan_hint">Наведите на штрихкод или QR-код</string>
+    <string name="camera_needed">Чтобы отсканировать карту, нужна камера.</string>
+    <string name="camera_allow">Разрешить камеру</string>
+    <string name="camera_settings">Открыть настройки</string>
+    <string name="new_card">Новая карта</string>
+    <string name="shop_name">Название магазина</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="back">Назад</string>
+    <string name="more">Ещё</string>
+    <string name="rename">Переименовать</string>
+    <string name="change_picture">Изменить картинку</string>
+    <string name="remove_picture">Убрать картинку</string>
+    <string name="picture_error">Не удалось открыть эту картинку.</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_title">Удалить %1$s?</string>
+    <string name="delete_message">Чтобы добавить её снова, понадобится сама карта.</string>
+    <string name="code_description">Код для сканирования</string>
+    <string name="widget_description">Самые нужные карты, в том числе на экране блокировки</string>
+    <string name="widget_empty">Карт пока нет. Нажмите, чтобы добавить.</string>
+    <string name="save_backup">Сохранить резервную копию</string>
+    <string name="restore_backup">Восстановить из копии</string>
+    <string name="backup_saved">Резервная копия сохранена</string>
+    <string name="backup_error">Не удалось сохранить резервную копию.</string>
+    <string name="cards_added">Добавлено карт: %1$d</string>
+    <string name="restore_error">Этот файл не является резервной копией карт.</string>
+</resources>

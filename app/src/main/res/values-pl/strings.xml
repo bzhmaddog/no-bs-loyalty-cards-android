@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Moje karty</string>
+    <string name="list_empty">Nie masz jeszcze kart.\nZeskanuj pierwszą.</string>
+    <string name="scan_title">Zeskanuj kartę</string>
+    <string name="scan_hint">Skieruj aparat na kod kreskowy lub kod QR</string>
+    <string name="camera_needed">Aparat jest potrzebny do zeskanowania karty.</string>
+    <string name="camera_allow">Zezwól na aparat</string>
+    <string name="camera_settings">Otwórz ustawienia</string>
+    <string name="new_card">Nowa karta</string>
+    <string name="shop_name">Nazwa sklepu</string>
+    <string name="save">Zapisz</string>
+    <string name="cancel">Anuluj</string>
+    <string name="back">Wstecz</string>
+    <string name="more">Więcej opcji</string>
+    <string name="rename">Zmień nazwę</string>
+    <string name="change_picture">Zmień obraz</string>
+    <string name="remove_picture">Usuń obraz</string>
+    <string name="picture_error">Nie można otworzyć tego obrazu.</string>
+    <string name="delete">Usuń</string>
+    <string name="delete_title">Usunąć %1$s?</string>
+    <string name="delete_message">Aby dodać ją ponownie, będzie potrzebna oryginalna karta.</string>
+    <string name="code_description">Kod do zeskanowania</string>
+    <string name="widget_description">Najczęściej używane karty, także na ekranie blokady</string>
+    <string name="widget_empty">Nie masz jeszcze kart. Dotknij, aby dodać.</string>
+    <string name="save_backup">Zapisz kopię zapasową</string>
+    <string name="restore_backup">Przywróć kopię zapasową</string>
+    <string name="backup_saved">Kopia zapasowa zapisana</string>
+    <string name="backup_error">Nie udało się zapisać kopii zapasowej.</string>
+    <string name="cards_added">Dodane karty: %1$d</string>
+    <string name="restore_error">Ten plik nie jest kopią zapasową kart.</string>
+</resources>

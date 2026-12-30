@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Mes cartes</string>
+    <string name="list_empty">Aucune carte pour le moment.\nScannez la première.</string>
+    <string name="scan_title">Scanner une carte</string>
+    <string name="scan_hint">Visez le code-barres ou le QR code</string>
+    <string name="camera_needed">L’appareil photo est nécessaire pour scanner votre carte.</string>
+    <string name="camera_allow">Autoriser l’appareil photo</string>
+    <string name="camera_settings">Ouvrir les paramètres</string>
+    <string name="new_card">Nouvelle carte</string>
+    <string name="shop_name">Nom du magasin</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+    <string name="back">Retour</string>
+    <string name="more">Plus d’options</string>
+    <string name="rename">Renommer</string>
+    <string name="change_picture">Changer l’image</string>
+    <string name="remove_picture">Supprimer l’image</string>
+    <string name="picture_error">Impossible d’ouvrir cette image.</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_title">Supprimer %1$s ?</string>
+    <string name="delete_message">Il vous faudra la carte d’origine pour l’ajouter à nouveau.</string>
+    <string name="code_description">Code à scanner</string>
+    <string name="widget_description">Vos cartes les plus utilisées, aussi sur l’écran de verrouillage</string>
+    <string name="widget_empty">Aucune carte. Touchez pour en ajouter une.</string>
+    <string name="save_backup">Enregistrer une sauvegarde</string>
+    <string name="restore_backup">Restaurer une sauvegarde</string>
+    <string name="backup_saved">Sauvegarde enregistrée</string>
+    <string name="backup_error">Impossible d’enregistrer la sauvegarde.</string>
+    <string name="cards_added">Cartes ajoutées : %1$d</string>
+    <string name="restore_error">Ce fichier n’est pas une sauvegarde de cartes.</string>
+</resources>

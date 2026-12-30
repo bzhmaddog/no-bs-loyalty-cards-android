@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">マイカード</string>
+    <string name="list_empty">カードはまだありません。\n最初の1枚をスキャンしましょう。</string>
+    <string name="scan_title">カードをスキャン</string>
+    <string name="scan_hint">バーコードまたはQRコードに向けてください</string>
+    <string name="camera_needed">カードのスキャンにはカメラが必要です。</string>
+    <string name="camera_allow">カメラを許可</string>
+    <string name="camera_settings">設定を開く</string>
+    <string name="new_card">新しいカード</string>
+    <string name="shop_name">店舗名</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="back">戻る</string>
+    <string name="more">その他のオプション</string>
+    <string name="rename">名前を変更</string>
+    <string name="change_picture">画像を変更</string>
+    <string name="remove_picture">画像を削除</string>
+    <string name="picture_error">この画像を開けません。</string>
+    <string name="delete">削除</string>
+    <string name="delete_title">%1$sを削除しますか？</string>
+    <string name="delete_message">もう一度追加するには、元のカードが必要です。</string>
+    <string name="code_description">スキャン用コード</string>
+    <string name="widget_description">よく使うカードをロック画面にも表示</string>
+    <string name="widget_empty">カードはまだありません。タップして追加。</string>
+    <string name="save_backup">バックアップを保存</string>
+    <string name="restore_backup">バックアップを復元</string>
+    <string name="backup_saved">バックアップを保存しました</string>
+    <string name="backup_error">バックアップを保存できませんでした。</string>
+    <string name="cards_added">追加したカード: %1$d</string>
+    <string name="restore_error">このファイルはカードのバックアップではありません。</string>
+</resources>

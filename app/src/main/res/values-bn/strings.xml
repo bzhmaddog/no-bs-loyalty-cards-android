@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">আমার কার্ড</string>
+    <string name="list_empty">এখনও কোনো কার্ড নেই।\nপ্রথম কার্ডটি স্ক্যান করুন।</string>
+    <string name="scan_title">কার্ড স্ক্যান করুন</string>
+    <string name="scan_hint">বারকোড বা QR কোডের দিকে ক্যামেরা ধরুন</string>
+    <string name="camera_needed">কার্ড স্ক্যান করতে ক্যামেরা প্রয়োজন।</string>
+    <string name="camera_allow">ক্যামেরার অনুমতি দিন</string>
+    <string name="camera_settings">সেটিংস খুলুন</string>
+    <string name="new_card">নতুন কার্ড</string>
+    <string name="shop_name">দোকানের নাম</string>
+    <string name="save">সেভ করুন</string>
+    <string name="cancel">বাতিল</string>
+    <string name="back">ফিরে যান</string>
+    <string name="more">আরও বিকল্প</string>
+    <string name="rename">নাম বদলান</string>
+    <string name="change_picture">ছবি বদলান</string>
+    <string name="remove_picture">ছবি সরান</string>
+    <string name="picture_error">এই ছবিটি খোলা যাচ্ছে না।</string>
+    <string name="delete">মুছুন</string>
+    <string name="delete_title">%1$s মুছবেন?</string>
+    <string name="delete_message">আবার যোগ করতে আসল কার্ডটি লাগবে।</string>
+    <string name="code_description">স্ক্যান করার কোড</string>
+    <string name="widget_description">আপনার সবচেয়ে বেশি ব্যবহৃত কার্ড, লক স্ক্রিনেও</string>
+    <string name="widget_empty">এখনও কোনো কার্ড নেই। যোগ করতে ট্যাপ করুন।</string>
+    <string name="save_backup">ব্যাকআপ সেভ করুন</string>
+    <string name="restore_backup">ব্যাকআপ ফিরিয়ে আনুন</string>
+    <string name="backup_saved">ব্যাকআপ সেভ হয়েছে</string>
+    <string name="backup_error">ব্যাকআপ সেভ করা যায়নি।</string>
+    <string name="cards_added">যোগ করা কার্ড: %1$d</string>
+    <string name="restore_error">এই ফাইলটি কার্ডের ব্যাকআপ নয়।</string>
+</resources>

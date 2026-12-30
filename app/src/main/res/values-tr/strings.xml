@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Kartlarım</string>
+    <string name="list_empty">Henüz kart yok.\nİlk kartınızı tarayın.</string>
+    <string name="scan_title">Kart tara</string>
+    <string name="scan_hint">Barkoda veya QR koduna doğrultun</string>
+    <string name="camera_needed">Kartınızı taramak için kamera gerekli.</string>
+    <string name="camera_allow">Kameraya izin ver</string>
+    <string name="camera_settings">Ayarları aç</string>
+    <string name="new_card">Yeni kart</string>
+    <string name="shop_name">Mağaza adı</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="back">Geri</string>
+    <string name="more">Diğer seçenekler</string>
+    <string name="rename">Yeniden adlandır</string>
+    <string name="change_picture">Resmi değiştir</string>
+    <string name="remove_picture">Resmi kaldır</string>
+    <string name="picture_error">Bu resim açılamıyor.</string>
+    <string name="delete">Sil</string>
+    <string name="delete_title">%1$s silinsin mi?</string>
+    <string name="delete_message">Yeniden eklemek için kartın aslı gerekir.</string>
+    <string name="code_description">Taranacak kod</string>
+    <string name="widget_description">En çok kullandığınız kartlar, kilit ekranında da</string>
+    <string name="widget_empty">Henüz kart yok. Eklemek için dokunun.</string>
+    <string name="save_backup">Yedek kaydet</string>
+    <string name="restore_backup">Yedeği geri yükle</string>
+    <string name="backup_saved">Yedek kaydedildi</string>
+    <string name="backup_error">Yedek kaydedilemedi.</string>
+    <string name="cards_added">Eklenen kart: %1$d</string>
+    <string name="restore_error">Bu dosya bir kart yedeği değil.</string>
+</resources>

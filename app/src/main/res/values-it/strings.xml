@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">Le mie carte</string>
+    <string name="list_empty">Ancora nessuna carta.\nScansiona la prima.</string>
+    <string name="scan_title">Scansiona una carta</string>
+    <string name="scan_hint">Inquadra il codice a barre o il codice QR</string>
+    <string name="camera_needed">Serve la fotocamera per scansionare la carta.</string>
+    <string name="camera_allow">Consenti fotocamera</string>
+    <string name="camera_settings">Apri impostazioni</string>
+    <string name="new_card">Nuova carta</string>
+    <string name="shop_name">Nome del negozio</string>
+    <string name="save">Salva</string>
+    <string name="cancel">Annulla</string>
+    <string name="back">Indietro</string>
+    <string name="more">Altre opzioni</string>
+    <string name="rename">Rinomina</string>
+    <string name="change_picture">Cambia immagine</string>
+    <string name="remove_picture">Rimuovi immagine</string>
+    <string name="picture_error">Impossibile aprire questa immagine.</string>
+    <string name="delete">Elimina</string>
+    <string name="delete_title">Eliminare %1$s?</string>
+    <string name="delete_message">Ti servirà la carta originale per aggiungerla di nuovo.</string>
+    <string name="code_description">Codice da scansionare</string>
+    <string name="widget_description">Le carte che usi di più, anche nella schermata di blocco</string>
+    <string name="widget_empty">Ancora nessuna carta. Tocca per aggiungerne una.</string>
+    <string name="save_backup">Salva un backup</string>
+    <string name="restore_backup">Ripristina un backup</string>
+    <string name="backup_saved">Backup salvato</string>
+    <string name="backup_error">Impossibile salvare il backup.</string>
+    <string name="cards_added">Carte aggiunte: %1$d</string>
+    <string name="restore_error">Questo file non è un backup delle carte.</string>
+</resources>

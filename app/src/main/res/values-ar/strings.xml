@@ -1,0 +1,31 @@
+<resources>
+    <string name="list_title">بطاقاتي</string>
+    <string name="list_empty">لا توجد بطاقات بعد.\nامسح بطاقتك الأولى.</string>
+    <string name="scan_title">مسح بطاقة</string>
+    <string name="scan_hint">وجّه الكاميرا نحو الباركود أو رمز QR</string>
+    <string name="camera_needed">الكاميرا مطلوبة لمسح بطاقتك.</string>
+    <string name="camera_allow">السماح بالكاميرا</string>
+    <string name="camera_settings">فتح الإعدادات</string>
+    <string name="new_card">بطاقة جديدة</string>
+    <string name="shop_name">اسم المتجر</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="back">رجوع</string>
+    <string name="more">خيارات أخرى</string>
+    <string name="rename">إعادة التسمية</string>
+    <string name="change_picture">تغيير الصورة</string>
+    <string name="remove_picture">إزالة الصورة</string>
+    <string name="picture_error">يتعذّر فتح هذه الصورة.</string>
+    <string name="delete">حذف</string>
+    <string name="delete_title">حذف %1$s؟</string>
+    <string name="delete_message">ستحتاج إلى البطاقة الأصلية لإضافتها مرة أخرى.</string>
+    <string name="code_description">الرمز المطلوب مسحه</string>
+    <string name="widget_description">بطاقاتك الأكثر استخدامًا، على شاشة القفل أيضًا</string>
+    <string name="widget_empty">لا توجد بطاقات بعد. انقر لإضافة بطاقة.</string>
+    <string name="save_backup">حفظ نسخة احتياطية</string>
+    <string name="restore_backup">استعادة نسخة احتياطية</string>
+    <string name="backup_saved">تم حفظ النسخة الاحتياطية</string>
+    <string name="backup_error">تعذّر حفظ النسخة الاحتياطية.</string>
+    <string name="cards_added">البطاقات المضافة: %1$d</string>
+    <string name="restore_error">هذا الملف ليس نسخة احتياطية للبطاقات.</string>
+</resources>
