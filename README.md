@@ -44,6 +44,8 @@ Shop names and logos belong to their respective owners. This app is not affiliat
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE.md): you may use, change and share this app for any noncommercial purpose. Commercial use is not permitted.
+Copyright © 2026 bzhmaddog
+
+This program is free software: you can redistribute it and/or modify it under the terms of the [GNU General Public License](LICENSE) as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It comes without any warranty.
 
 Shop logos and third-party libraries are not covered by this license and remain under their own terms.
